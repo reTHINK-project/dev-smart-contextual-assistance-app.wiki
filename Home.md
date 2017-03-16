@@ -37,6 +37,16 @@
           })();
         </script>
 ```
-7.
+7. On systemjs.config.js file
+   1. Add at packages `'.': { defaultJSExtensions: 'js' },`
+   2. Edit npm folder_name at paths
+   3. Add at paths `"*": "*.js" `. Should be like this
+```html 
+    paths: {
+         'npm:': 'folder/',
+         "*": "*.js" 
+       },
+```
+   
 
 
