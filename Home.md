@@ -24,7 +24,7 @@
 
 6. Some changes on index.html file
    1. Edit <base href="/"> to <base href="/dev-smart-contextual-assistance-app/">
-   2. Edit every src with "node_modules" to "folder_name" that you chose on step 2
+   2. Edit every src with "node_modules" to "folder_name", that you chose on step 2
    3. Add this script
 ```html
         <script>
@@ -39,7 +39,7 @@
 ```
 7. On systemjs.config.js file
    1. Add at packages `'.': { defaultJSExtensions: 'js' },`
-   2. Edit npm folder_name at paths
+   2. Edit npm folder_name at paths, that you chose at step 2
    3. Add at paths `"*": "*.js" `. Should be like this
 ```html 
     paths: {
