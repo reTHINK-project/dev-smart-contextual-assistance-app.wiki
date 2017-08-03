@@ -23,7 +23,7 @@
 ```
 
 6. Some changes on index.html file
-   1. Edit <base href="/"> to <base href="/dev-smart-contextual-assistance-app/">
+   1. Edit  ``` <base href="/"> to <base href="/dev-smart-contextual-assistance-app/"> ```
   
    
 
